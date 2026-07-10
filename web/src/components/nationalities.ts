@@ -1,0 +1,17 @@
+export const nationalities = [
+    { value: "american", label: "Amerikaans" },
+    { value: "british", label: "Brits" },
+    { value: "canadian", label: "Canadees" },
+    { value: "chinese", label: "Chinees" },
+    { value: "dutch", label: "Nederlands" },
+    { value: "french", label: "Frans" },
+    { value: "german", label: "Duits" },
+    { value: "indian", label: "Indiaas" },
+    { value: "irish", label: "Iers" },
+    { value: "italian", label: "Italiaans" },
+    { value: "japanese", label: "Japans" },
+    { value: "korean", label: "Koreaans" },
+    { value: "mexican", label: "Mexicaans" },
+    { value: "russian", label: "Russisch" },
+    { value: "spanish", label: "Spaans" },
+];
